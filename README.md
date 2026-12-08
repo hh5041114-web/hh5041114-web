@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm hhh 👋
 
-<!--
-**hh5041114-web/hh5041114-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent builder working on AI-assisted game development and content-production pipelines.
 
-Here are some ideas to get you started:
+## What I'm building
+- **AI Xianxia Open World** — a UE5 open-world xianxia game prototype with high player freedom, sects, cultivation realms, destructible environments and NPCs with identities and memory.
+- **Image-to-3D asset pipeline** — generating game-ready characters, props, pills, creatures and environments with image-to-3D models such as TRELLIS.2, then cleaning and preparing them for UE5.
+- **AI comic-drama and long-form writing workflows** — character-consistent asset generation, shot planning and production automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I work with
+Unreal Engine 5 · Python · image-to-3D models · AI agents · Grok / Grok Build (applying) · Blender workflows
+
+## Currently exploring
+Using Grok Build, the Grok API, Imagine and Grok Bot for coding agents, NPC behaviour, asset generation and production automation.
+
+X: https://x.com/hhhfqq3
